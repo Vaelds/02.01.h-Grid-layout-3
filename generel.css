@@ -1,0 +1,35 @@
+/* FIL: generel.css */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+}
+
+h2 {
+  margin: 0.8rem 0 0.4rem;
+}
+
+p {
+  margin: 0 0 0.6rem;
+}
+
+.column {
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  padding: 0.6rem 0.9rem;
+  border-radius: 8px;
+  background: #e6eef7;
+  color: #123a66;
+  font-weight: 700;
+}
